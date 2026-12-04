@@ -235,6 +235,7 @@ footer a{color:#D8CCF7}
    <select name="servicio"><option>Plan integral</option><option>Redes sociales</option><option>Publicidad digital</option><option>Branding</option><option>Diseño web</option><option>Otro</option></select>
    <textarea name="mensaje" placeholder="¿Cómo podemos ayudarte?"></textarea>
    <button class="btn" type="submit">Enviar mensaje</button>
+   <p id="fmsg" style="display:none;color:#D8CCF7;font-size:15px">Gracias por tu interés. Nuestro formulario se está actualizando; por favor contáctanos a través de nuestras redes sociales.</p>
   </form>
  </div>
 </section>
@@ -248,6 +249,7 @@ footer a{color:#D8CCF7}
 </footer>
 <script>
 document.getElementById('y').textContent=new Date().getFullYear();
+document.getElementById('f').addEventListener('submit',function(e){if(!/netlify\.app$/.test(location.hostname)){e.preventDefault();var n=document.getElementById('fmsg');n.style.display='block';}});
 </script>
 </body>
 </html>
